@@ -6,12 +6,13 @@ type IProps = {
 };
 export default function WalkingGirl({className}: IProps) {
   return (
-    <div className={cn(
+    <div
+      className={cn(
         "w-[500px] aspect-[1.2] relative",
         "overflow-hidden flex items-start",
-        "bg-red-500",
         className
-    )}>
+      )}
+    >
       <Image
         src="/loading.webp"
         className={cn("select-none pointer-events-none")}

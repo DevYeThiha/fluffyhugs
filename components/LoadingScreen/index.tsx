@@ -36,19 +36,14 @@ const LoadingScreen: React.FC = () => {
       <motion.div
         animate={bgControl}
         className={cn(
-          "w-screen h-screen relative flex-center bg-[#0f1115] z-1000"
+          "w-screen h-screen relative flex-center z-1000",
+          "bg-white"
         )}
       >
-        <div className="relative w-[226px] h-[117.69px] scale-75">
-            <motion.div
-              className={cn("absolute top-[45px] opacity-0")}
-              style={{}}
-              variants={{}}
-              animate={loaded ? "enter" : "initial"}
-            >
-              <div
+        <div className="relative w-max scale-75">
+             <div
                 className={cn(
-                  "w-[100px] aspect-square relative",
+                  "w-[200px] aspect-square relative",
                   "overflow-hidden flex items-start",
                 )}
               >
@@ -67,7 +62,6 @@ const LoadingScreen: React.FC = () => {
                   draggable={false}
                 />
               </div>
-            </motion.div>
           </div>
       </motion.div>
     </div>
