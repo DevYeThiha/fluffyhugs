@@ -1,0 +1,37 @@
+@utility flex-center {
+  @apply flex items-center justify-center;
+}
+
+@utility default-transition {
+  @apply transition-all duration-300 ease-in-out;
+}
+
+@utility fixed-screen {
+  @apply w-screen h-screen fixed top-0 left-0;
+}
+@utility fixed-screen-center {
+  @apply flex-center fixed-screen;
+}
+@utility flex-screen-center {
+  @apply flex-center w-screen h-screen;
+}
+
+@utility flex-y {
+  @apply flex flex-col
+}
+
+@utility flex-x {
+  @apply flex flex-row
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;     /* Firefox */
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;             /* Chrome, Safari, Opera */
+  }
+}
+
